@@ -1,0 +1,23 @@
+# Build & runtime scratch (local HDD files preserved untouched)
+target/
+*.tmp
+*.log
+*.lock
+*.poet-source.lock
+.synth/
+__pycache__/
+
+# Exclude superseded pre-EMF RGBA8 .10d & pre-v4 .emf files at all depths (strict Q42EMF64 v4 + EMF .10d only)
+*.10d
+*.emf
+/dist/regional-leaves/
+/dist/regional/
+!/dist/*-v4.emf
+previews/*_albedo.png
+previews/*_normal.png
+previews/*_orm.png
+previews/pbr-*.png
+previews/playwright-*.png
+
+# Track verified EMF-bound .10d v2 & unified .hmc
+!/dist/*-emf.10d

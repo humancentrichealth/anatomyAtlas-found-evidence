@@ -1,0 +1,9 @@
+{
+  "job": "FOUND-EVIDENCE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "F02 source-intake provenance, source-local CT frame replay, measured two-cavity native calibration phantom and executable voxel-to-metre uncertainty checks.",
+  "openScope": "Original F02 source coordinates support isolated reference comparison. Patient and cross-source registration, physical instrument traceability and external experimental uncertainty calibration, clinical review and legal admissibility remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave70\\found-evidence-rights-frames-r2"
+}

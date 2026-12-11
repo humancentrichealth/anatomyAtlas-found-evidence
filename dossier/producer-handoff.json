@@ -1,0 +1,775 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "FOUND-EVIDENCE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2",
+  "producer": "w70-p8-found-evidence-rights-frames",
+  "scope": "F02 source-intake provenance, source-local CT frame replay, measured two-cavity native calibration phantom and executable voxel-to-metre uncertainty checks.",
+  "openScope": "Original F02 source coordinates support isolated reference comparison. Patient and cross-source registration, physical instrument traceability and external experimental uncertainty calibration, clinical review and legal admissibility remain open.",
+  "canonicalSlug": "f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2",
+  "candidateRun": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical",
+  "package": {
+    "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.hmc",
+    "sha256": "335c2fae3f5dbb31d984dd6fec55a1eb167aa850678e4f262e2266f140470475",
+    "bytes": 13105896
+  },
+  "strict": {
+    "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/strict/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.hmc",
+    "sha256": "335c2fae3f5dbb31d984dd6fec55a1eb167aa850678e4f262e2266f140470475",
+    "bytes": 13105896
+  },
+  "reopenMatch": true,
+  "primary": {
+    "meshTriangles": 7680,
+    "meshVertices": 3846,
+    "coordinateWeldedVertices": 3846,
+    "coordinateWeldedEdges": 11520,
+    "coordinateWeldedEulerCharacteristic": 6,
+    "hasHolo": true,
+    "hasSdfb": true,
+    "hasCbld": true,
+    "hasSkl2": true,
+    "hasAref": false,
+    "boundaryEdges": 0,
+    "nonmanifoldEdges": 0,
+    "unbalancedEdges": 0,
+    "degenerateFaces": 0,
+    "shells": [
+      {
+        "triangles": 3840,
+        "signedSixVolumeQuantized": 1102091037224425
+      },
+      {
+        "triangles": 1920,
+        "signedSixVolumeQuantized": -40728389318554
+      },
+      {
+        "triangles": 1920,
+        "signedSixVolumeQuantized": -34211431986510
+      }
+    ]
+  },
+  "cutaways": {
+    "midsagittal-metrological-datum": {
+      "registeredSource": {
+        "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/seal-cranial/export/cranial-section-source.10d",
+        "sha256": "99096b07ce9884c8a0fc7866aef666a8b86329c184f645ac4818cb4a6db6c9cf",
+        "bytes": 474688
+      },
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/native-cuts/export/sections/midsagittal-metrological-datum.json",
+        "sha256": "23e0cf95f8312ff910b7ef368d66dac983fcf8d0d2156b89ac2e700d83dd06f9",
+        "bytes": 1319
+      },
+      "wallTriangles": 18076,
+      "lumenTriangles": 1510,
+      "pickIRIs": {
+        "0": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#fixture-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#fixture-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#metrological-cranial-reference-datum-cavity"
+      },
+      "positiveContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 0.004086590809920351,
+        "axes": [
+          1,
+          2
+        ],
+        "boundsM": [
+          [
+            0.04700014,
+            0.00600014
+          ],
+          [
+            0.1330016,
+            0.05600102
+          ]
+        ],
+        "vertices": 132
+      },
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.056663155316414894,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.184,
+              -0.09380263
+            ],
+            [
+              0.185,
+              0.09254911
+            ]
+          ],
+          "vertices": 176
+        }
+      ]
+    },
+    "coronal-affine-calibration-plane": {
+      "registeredSource": {
+        "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/seal-pelvic/export/pelvic-section-source.10d",
+        "sha256": "5adeed9e0f8e5c790f7d9c14dc49f1cf72778d7e1a8ce6752149bced54561506",
+        "bytes": 577216
+      },
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/native-cuts/export/sections/coronal-affine-calibration-plane.json",
+        "sha256": "d973d5cbe8105c46386a5628a333321ca9792d3a5f7e069273020ddde53d20e3",
+        "bytes": 1322
+      },
+      "wallTriangles": 56730,
+      "lumenTriangles": 4744,
+      "pickIRIs": {
+        "0": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#fixture-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#fixture-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#metrological-pelvic-reference-datum-cavity"
+      },
+      "positiveContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 0.006164631695424847,
+        "axes": [
+          0,
+          1
+        ],
+        "boundsM": [
+          [
+            0.01953574,
+            -0.1290005
+          ],
+          [
+            0.09646431,
+            -0.04299904
+          ]
+        ],
+        "vertices": 132
+      },
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.08209447435299135,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.12542004,
+              -0.184
+            ],
+            [
+              0.12542004,
+              0.185
+            ]
+          ],
+          "vertices": 174
+        }
+      ]
+    },
+    "axial-uncertainty-envelope": {
+      "registeredSource": {
+        "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/seal-cranial/export/cranial-section-source.10d",
+        "sha256": "99096b07ce9884c8a0fc7866aef666a8b86329c184f645ac4818cb4a6db6c9cf",
+        "bytes": 474688
+      },
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.09
+      ],
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/native-cuts/export/sections/axial-uncertainty-envelope.json",
+        "sha256": "7aa8edb959d3615a248d7b7cec0cfbd89fe2dbd380483314481ac0ec3a4999fd",
+        "bytes": 1322
+      },
+      "wallTriangles": 14134,
+      "lumenTriangles": 2778,
+      "pickIRIs": {
+        "0": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#fixture-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#fixture-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:foundation:adult-reference:f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2:r2#metrological-cranial-reference-datum-cavity"
+      },
+      "positiveContour": {
+        "enclosedPositiveContour": true,
+        "areaM2": 0.005308996701573648,
+        "axes": [
+          0,
+          2
+        ],
+        "boundsM": [
+          [
+            -0.06200009,
+            0.00600013
+          ],
+          [
+            0.06200009,
+            0.05600103
+          ]
+        ],
+        "vertices": 192
+      },
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.03312918718198405,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.11890619,
+              -0.07686492
+            ],
+            [
+              0.11890619,
+              0.08036521
+            ]
+          ],
+          "vertices": 192
+        }
+      ]
+    }
+  },
+  "cavityIriGate": {
+    "pass": true
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/author.py",
+      "sha256": "bf064a117d38b41e80bcf406cb329a115a6263e8f383b5203a387d6460a6fff3",
+      "bytes": 46104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/authorship.n3",
+      "sha256": "d25956f0d944286f9e810a866d1d9715b85d0934b5fd7478e0a9d6becf9a2fc5",
+      "bytes": 678
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/compile-element.log",
+      "sha256": "3b1a917ab8dc20f699c9dda74469f7cf83e97de2ebf1dc8916f951ad78057231",
+      "bytes": 851
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/compile-f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.log",
+      "sha256": "a1b6c8fca77e3389e3466c2224454a3d88cef9752b6a9050b0dda030721a8210",
+      "bytes": 1157
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-affineRow0-5bc5ac6fab42e30.log",
+      "sha256": "e7a43b08040c7b68c4741556dc6b4b56048197ab07a154a87c2661d7e62ab900",
+      "bytes": 372
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-affineRow1-5bc5ac6fab42e30.log",
+      "sha256": "0bf844b247d400ac2069ff2cca6ec6f60ad3a54832f369e9e964580905d01637",
+      "bytes": 378
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-affineRow2-5bc5ac6fab42e30.log",
+      "sha256": "65e21c64606cad57efba73ef52f765dd0beededca552f4a393e51f6a2083506a",
+      "bytes": 300
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-affineRow3-5bc5ac6fab42e30.log",
+      "sha256": "ac3327e1719cd9c6c6bf58cfbbf2d75c68f753106a5377b0adb0167a9c329068",
+      "bytes": 290
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-covarianceRow0-5bc5ac6fab42e30.log",
+      "sha256": "ea7448d6c9ab963f4c6df6fdd645bb1b91c6d8c88e590110fd57d8f0f69d722e",
+      "bytes": 390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-covarianceRow1-5bc5ac6fab42e30.log",
+      "sha256": "c72de1037add934368fb96a1b971a5574d6087849c8b1e1f785d13a958e3e7ab",
+      "bytes": 368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-covarianceRow2-5bc5ac6fab42e30.log",
+      "sha256": "21d15e5c44ec5de5158dc70de516d6a8d94697fdde844aaa9d59e37d88b57b17",
+      "bytes": 348
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-expandedComponentUncertaintyM-5bc5ac6fab42e30.log",
+      "sha256": "a823a1984c5434aca0c93a3654bf704f83bd320054cab324241e09beb0dae507",
+      "bytes": 390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-f02-all.log",
+      "sha256": "c9a0f6141810a2b4267c30f5985dbc1bdd07f95eff2d269aa9d000b6edc9cedb",
+      "bytes": 1408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-intakeReceiptDigest-c5cce0443b88cc.log",
+      "sha256": "24abbcb7978217563effbd804076e4d4271e8dcc4e09d0717d73c3f6e1af31e0",
+      "bytes": 384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-legalContext-defa10a3de16912.log",
+      "sha256": "f57bf2b632c60be037e6175501191064bf73b4b115f04998746af90f4d6eab9f",
+      "bytes": 364
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-physicallyMeasuredAxisSpansMetres-a6fa0d0ba5b5be2.log",
+      "sha256": "36d1b3d8dcc36c902c780effbe84651eeefe087d20949d4cb31ab286b7670476",
+      "bytes": 382
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-physicallyMeasuredAxisSpansMetres-b87d7a3b849d121.log",
+      "sha256": "55a45ce45e2e3b7ee77d39fb9eeca860995276e75e2bee79bd35b3d435b4711e",
+      "bytes": 382
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element-query-rig.log",
+      "sha256": "6afdf9ee57a54284f25b90be3ab289ef31b85b83f03679020b52f7e7e63cec84",
+      "bytes": 4067
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element.n3",
+      "sha256": "f34535337ac9e172947c45adcf36f082f4436e375b43f7142417132db618fc4c",
+      "bytes": 32955
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element.q42",
+      "sha256": "ea6533528768e38c3c195417bcd8d923ce4ffc3cdcdc857aecdf1fd003b0791d",
+      "bytes": 13291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element.shacl.ttl",
+      "sha256": "fe08a3ecbde1d151d04fd2684a18fe1b17e161ca6ebe56bc23a6813c65c90474",
+      "bytes": 584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/element.shex",
+      "sha256": "f3b7214abb6f49b659be49e7b33cfde0d02f514fc9be427106c06ed1f3b81269",
+      "bytes": 405
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/authoring/cranial.vibe",
+      "sha256": "98f82626b69bd07d8673fedc090743721261560ba81bdce767a658e11b7780bf",
+      "bytes": 136062
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/authoring/native-cuts.vibe",
+      "sha256": "8296a59ed2fda7badd43e2d515871c8efe4a90fe4cbe546131681ac7a0080af5",
+      "bytes": 1000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/authoring/pelvic.vibe",
+      "sha256": "9b224c66d79a457b94329da256b3983b8248f51e66ffc10784ff016f4a72ceb8",
+      "bytes": 133811
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/authoring/section-views.vibe",
+      "sha256": "a8463a4bb0c421967de343a42c49cd128d1e15bfc52cd7304f773fa127ee9e4c",
+      "bytes": 134917
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/authorship.n3",
+      "sha256": "d25956f0d944286f9e810a866d1d9715b85d0934b5fd7478e0a9d6becf9a2fc5",
+      "bytes": 678
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/cranial-section-source.10d",
+      "sha256": "99096b07ce9884c8a0fc7866aef666a8b86329c184f645ac4818cb4a6db6c9cf",
+      "bytes": 474688
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/cranial.sdfb",
+      "sha256": "1112da44006cb23cec12ca7b3b6f92ba6592e19d9b40599abf1ba99809ee6633",
+      "bytes": 395200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/element.n3",
+      "sha256": "f34535337ac9e172947c45adcf36f082f4436e375b43f7142417132db618fc4c",
+      "bytes": 32955
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/element.q42",
+      "sha256": "ea6533528768e38c3c195417bcd8d923ce4ffc3cdcdc857aecdf1fd003b0791d",
+      "bytes": 13291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/element.shacl.ttl",
+      "sha256": "fe08a3ecbde1d151d04fd2684a18fe1b17e161ca6ebe56bc23a6813c65c90474",
+      "bytes": 584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/element.shex",
+      "sha256": "f3b7214abb6f49b659be49e7b33cfde0d02f514fc9be427106c06ed1f3b81269",
+      "bytes": 405
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.10d",
+      "sha256": "a5cb6bc0d39b17501242bec65b87ac554b01fb89f0e4a57683d8d3edebd5072b",
+      "bytes": 478848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.q42",
+      "sha256": "0728bff3cdc72a7e7f4b5245cca3bcf5a10e29067af9b115532724e2b3206d55",
+      "bytes": 13291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.sdfb",
+      "sha256": "1112da44006cb23cec12ca7b3b6f92ba6592e19d9b40599abf1ba99809ee6633",
+      "bytes": 395200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "362bf0a328052bcfcb88188e9ad6dd8437a83708a8d28f98fee6e4932361241f",
+      "bytes": 675
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/ontology-verification.json",
+      "sha256": "ef02c30d6f1d61bc7e7836dabe93862f1a29170eb2810052d01f08fe9057267c",
+      "bytes": 1487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/pelvic-section-source.10d",
+      "sha256": "5adeed9e0f8e5c790f7d9c14dc49f1cf72778d7e1a8ce6752149bced54561506",
+      "bytes": 577216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/pelvic.sdfb",
+      "sha256": "03b0c43980e8f03d32351c9081465ae8d72f4c63ea46719930e495a2539f7eff",
+      "bytes": 497728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/sections/axial-uncertainty-envelope.json",
+      "sha256": "7aa8edb959d3615a248d7b7cec0cfbd89fe2dbd380483314481ac0ec3a4999fd",
+      "bytes": 1322
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/sections/coronal-affine-calibration-plane.json",
+      "sha256": "d973d5cbe8105c46386a5628a333321ca9792d3a5f7e069273020ddde53d20e3",
+      "bytes": 1322
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/sections/midsagittal-metrological-datum.json",
+      "sha256": "23e0cf95f8312ff910b7ef368d66dac983fcf8d0d2156b89ac2e700d83dd06f9",
+      "bytes": 1319
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/species.md",
+      "sha256": "31fb373c61752dc17c9f503e17f91176bb63f362323b89023146f2c32e8a3c3a",
+      "bytes": 1889
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/axial-uncertainty-envelope/front-view-assumed.png",
+      "sha256": "87deb5776db693676702093291c4ff5471da5bd76cbf1451e754d0e37f51781d",
+      "bytes": 409775
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/axial-uncertainty-envelope/side-view-assumed.png",
+      "sha256": "2d78ee7b909a5cfd6cfe1271d15fac0293baa6225d625338be0cdbce5aab4c6a",
+      "bytes": 364563
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/axial-uncertainty-envelope/three-quarter-view-assumed.png",
+      "sha256": "9a914cfbf442ab755ba74e2e371521bca0cf5a3743d3f8d60b239a3f28cec046",
+      "bytes": 476773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/axial-uncertainty-envelope.10d",
+      "sha256": "22841f88fa9385f039527ba0ed79e391287bf9fa3194081bb3bfaf11d2fb5ab2",
+      "bytes": 66368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/coronal-affine-calibration-plane/front-view-assumed.png",
+      "sha256": "417d245795a0cf45fb5842ef01124147601a227d538ceeadb719a8c59802dd53",
+      "bytes": 259927
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/coronal-affine-calibration-plane/side-view-assumed.png",
+      "sha256": "4398c243a626af1a0edb5021c5a419130f29c8e03750ae0c5ce28410c0d10f65",
+      "bytes": 275781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/coronal-affine-calibration-plane/three-quarter-view-assumed.png",
+      "sha256": "b92773beea32cd7c645c57806e25296968c0e0f6338c966e6fd7fac90cd4d090",
+      "bytes": 229241
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/coronal-affine-calibration-plane.10d",
+      "sha256": "1c7b30c9e6efbbfe4879cffafa22b3f93e74edb9b47218635ed4ac4fbd2e8a2d",
+      "bytes": 44416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/midsagittal-metrological-datum/front-view-assumed.png",
+      "sha256": "a15903409735a7eeba5b23f987c11e8b242a32fc859e270d31575d2b016e1684",
+      "bytes": 325853
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/midsagittal-metrological-datum/side-view-assumed.png",
+      "sha256": "2f3ddb39aaf07fa8fde0035eefc0c671aed1b4fe6b5e1adf42494146f2018219",
+      "bytes": 237652
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/midsagittal-metrological-datum/three-quarter-view-assumed.png",
+      "sha256": "c4c5cd19be5dc1b3a4345b23eb4bcaec8299d910e0085e8288a62d2d3d6bbb8e",
+      "bytes": 301822
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/supplementary/open/midsagittal-metrological-datum.10d",
+      "sha256": "b68e07d041cc1a25cbe4e73aac788b76c0424f0053b2cd318e8e959a7f2bb65d",
+      "bytes": 41280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/verification/author.py",
+      "sha256": "bf064a117d38b41e80bcf406cb329a115a6263e8f383b5203a387d6460a6fff3",
+      "bytes": 46104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/verification/metrology.py",
+      "sha256": "22ccdd511904c4f0a415684e01cb58e43ec8bbc31640e6cde60ba0b7b9119439",
+      "bytes": 10706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/verification/native-metrology-verification.json",
+      "sha256": "7a0894a09561b7a55b17a8748d8ed97b7de49bee6bdf02daebd68b94cd7ce463",
+      "bytes": 14846
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/verification/native-section-audit.json",
+      "sha256": "accb3adaec7281983945f5e4dd454f6794009b3c75ece00dfc0134cd870e1e10",
+      "bytes": 6628
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/export/verification/reference-intake-verification.json",
+      "sha256": "52a61f372c11268748f3808576a1ea7d399c2cfc3b08ccf346090960bf54529f",
+      "bytes": 12127
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-affineRow0-5bc5ac6fab42e30.log",
+      "sha256": "341188ed789493325fd60a951f1f7e7440ef0f88f5a951d1410925d4e058a095",
+      "bytes": 474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-affineRow1-5bc5ac6fab42e30.log",
+      "sha256": "2547ff9f592d57c096b44d1c0e30f735f7881e72385221b2f89c9d8b99597707",
+      "bytes": 480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-affineRow2-5bc5ac6fab42e30.log",
+      "sha256": "7d87fb9b5615bfc396b58faf8dd45e30ee809431fc0945e82cd9ee5401fbc940",
+      "bytes": 402
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-affineRow3-5bc5ac6fab42e30.log",
+      "sha256": "01b195a8ddd66244d46f98a10517b70eb9f18fa42759a007ceae1d2b42ede587",
+      "bytes": 392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-covarianceRow0-5bc5ac6fab42e30.log",
+      "sha256": "43e4a36861523cd251e2f6e6a3cecc171c391beb5a61e94f5bb12c2386b27541",
+      "bytes": 492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-covarianceRow1-5bc5ac6fab42e30.log",
+      "sha256": "1ca0337d54f82e90096ffa2050c2c093c69ecc55ce57c3a7d410d65b3b71e6d9",
+      "bytes": 470
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-covarianceRow2-5bc5ac6fab42e30.log",
+      "sha256": "df03078ad62679645c78c9e17eecf1f16819aab9da406c5e269b1dcb6245ec04",
+      "bytes": 450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-expandedComponentUncertaintyM-5bc5ac6fab42e30.log",
+      "sha256": "595285923b26ec482cb2ad07a15c33ed80ae41054e64ddbf847b68da0d7f0fb9",
+      "bytes": 492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-f02-all.log",
+      "sha256": "7bb932b235cd662c756362c02ea7f341a0dfdcbcef4bd3cb602148590cc9b28b",
+      "bytes": 1510
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-intakeReceiptDigest-c5cce0443b88cc.log",
+      "sha256": "15b7fcfefdf637f9a2b733fe8cd372c777a8a0fdbe895f275831287dce47497c",
+      "bytes": 486
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-legalContext-defa10a3de16912.log",
+      "sha256": "b2d07b19bddb6667863c72aff85dad5f9ab31a3220be1c0df672a9adab453dbc",
+      "bytes": 466
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-physicallyMeasuredAxisSpansMetres-a6fa0d0ba5b5be2.log",
+      "sha256": "c695e6e216d51ea50e11425af5fcf50de03183ac93548f795b397a0f5ff3c504",
+      "bytes": 484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-physicallyMeasuredAxisSpansMetres-b87d7a3b849d121.log",
+      "sha256": "3f96f9d31b504cc378a8efdbac1f6dafd38d63d602ac13304acee47c993f8892",
+      "bytes": 484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2-query-rig.log",
+      "sha256": "3ef41bf929957531e53f596cc1652ce22ddd6023e9a99316d010adc363aec3fa",
+      "bytes": 4169
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.hmc",
+      "sha256": "335c2fae3f5dbb31d984dd6fec55a1eb167aa850678e4f262e2266f140470475",
+      "bytes": 13105896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.q42",
+      "sha256": "0728bff3cdc72a7e7f4b5245cca3bcf5a10e29067af9b115532724e2b3206d55",
+      "bytes": 13291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/manifest.q42.yaml",
+      "sha256": "362bf0a328052bcfcb88188e9ad6dd8437a83708a8d28f98fee6e4932361241f",
+      "bytes": 675
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/member-verification.json",
+      "sha256": "39af914573f0d1a38c3b801524b83af6afe0e39316766ea743573b5d623b1dc0",
+      "bytes": 5164
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/native-rig-q42-parity.json",
+      "sha256": "8d345b0cddb4f62b887242686ed5ea19517f7c19f083a9f00db7601f0b715f6c",
+      "bytes": 4524
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/native-validation.json",
+      "sha256": "9abc7aa26bbd34b99ef35d4be26b6d79153125cdd9de208de86874c206c10ad0",
+      "bytes": 4729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/ontology-cranial-fma.log",
+      "sha256": "ef12fa6b979cd800d8966fa70a20cb38257c2a62adba852cc7ed0ddc2a7f7976",
+      "bytes": 234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/ontology-cranial-uberon.log",
+      "sha256": "49ad6e8c3f0efb442016594a65417b6f107d6f4381b76775410078e42686b878",
+      "bytes": 234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/ontology-pelvic-fma.log",
+      "sha256": "0e04792e80188fa8a88652c687706361af9681635b5507bfbac98128c78eae21",
+      "bytes": 232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/ontology-pelvic-uberon.log",
+      "sha256": "b097e5ce100e1a333b9716138a4fd18b2420d4624a560b70dbf2a35bc1e5be5b",
+      "bytes": 232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/ontology-verification.json",
+      "sha256": "ef02c30d6f1d61bc7e7836dabe93862f1a29170eb2810052d01f08fe9057267c",
+      "bytes": 1487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "6750f80500da0e6f065d8400c3997570643b999f825d673fc9ed3c72241dda5a",
+      "bytes": 437975
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/preview/index.html",
+      "sha256": "e17bd7d841b3c522546ab2ee62737baea40d21897646899a0ff88ed99475f6b4",
+      "bytes": 1824474
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/preview/review-receipt.json",
+      "sha256": "da7e5e40f5fa3403d4b1831a9e123979f2304a4e3e7eb89c4a48447aaeaff39e",
+      "bytes": 3972
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "62d1ba78e50ee5296e613c11ac30ddc49c933da9a398ecb589f9a866f565330a",
+      "bytes": 389112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "18c722e1708dfcfef9d1bbc8e58bfba0f60a95c39dd3014e3d3d20c29a526506",
+      "bytes": 523940
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/preview.log",
+      "sha256": "a74d8955945584876ebb6a3738ddbb649192ab3875371742ae795aec87fcd41c",
+      "bytes": 130
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/produce.log",
+      "sha256": "cdfb4b39e90d56083d6e31e6353450592634ab40ebb12381a41b095c090c68ba",
+      "bytes": 439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/reopen.log",
+      "sha256": "52e569ccfe78ccffabd7d77cee52468c2a90a73d92bdad7d7f8441fdfcf1b2f2",
+      "bytes": 453
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/source.vibe",
+      "sha256": "547ed7777e661b9ad8cda001a203f4b5b1b34c6d6e4a02286a3a7c4e170ea317",
+      "bytes": 3640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/species.md",
+      "sha256": "31fb373c61752dc17c9f503e17f91176bb63f362323b89023146f2c32e8a3c3a",
+      "bytes": 1889
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/strict/f02-evidentiary-provenance-reference-coordinate-frames-and-metrological-uncertainty-calibration-envelope-skl2.hmc",
+      "sha256": "335c2fae3f5dbb31d984dd6fec55a1eb167aa850678e4f262e2266f140470475",
+      "bytes": 13105896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/validate.log",
+      "sha256": "d071c7e75961c918f2645ff601e5ce6366093a05511642ac842017907dab7dd6",
+      "bytes": 14802
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/canonical/verify.log",
+      "sha256": "e42e62537fd3e4bf5cc9bf20631d4d6e37e59fae0c06137c859b717cb1f7181b",
+      "bytes": 2090
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/metrology.py",
+      "sha256": "22ccdd511904c4f0a415684e01cb58e43ec8bbc31640e6cde60ba0b7b9119439",
+      "bytes": 10706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/native-metrology-verification.json",
+      "sha256": "7a0894a09561b7a55b17a8748d8ed97b7de49bee6bdf02daebd68b94cd7ce463",
+      "bytes": 14846
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/native-section-audit.json",
+      "sha256": "accb3adaec7281983945f5e4dd454f6794009b3c75ece00dfc0134cd870e1e10",
+      "bytes": 6628
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/reference-intake-verification.json",
+      "sha256": "52a61f372c11268748f3808576a1ea7d399c2cfc3b08ccf346090960bf54529f",
+      "bytes": 12127
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/found-evidence-rights-frames-r2/selection.json",
+      "sha256": "1691069dfe8a54bea88b18f9fcc5902052e47bd2dff208c070656fa8b0d91dc6",
+      "bytes": 6033
+    }
+  ]
+}
